@@ -14,7 +14,7 @@ Dataset: Amazon Sales Data India.xlsx
 The dataset contains Amazon India sales information.
 
 ## Dashboard Preview
-![Amazon India Sales Dashboard](screenshots/dashboard.png.png)
+![Amazon India Sales Dashboard](screenshots/dashboard.png)
 
 ## Project Files
 - data/ – Original Excel dataset
